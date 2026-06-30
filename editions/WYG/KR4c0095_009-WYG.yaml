@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4c0095/WYG/v1/juan/9
+seq: 9
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 司空表聖文集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 08:38:27.445011'
+  source:
+    repository: kanripo
+    path: KR4c0095/KR4c0095_009.txt
+hash: sha256:1f5969ab6749b3fde433dd8531f80baeb9023593ef7b75a31ef590e3cc129b16
