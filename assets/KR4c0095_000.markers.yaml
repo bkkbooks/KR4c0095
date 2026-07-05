@@ -13,7 +13,6 @@ markers:
 
       ', id: KR4c0095_krp_000-bkkkrnewl2}
   - {type: line-break, offset: 7, content: '', id: KR4c0095_SBCK_000-1a02}
-  - {type: substitution, offset: 25, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1129}}
   - {type: 'kr:newline', offset: 28, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl3}
@@ -28,7 +27,6 @@ markers:
 
       ', id: KR4c0095_krp_000-bkkkrnewl5}
   - {type: line-break, offset: 70, content: '', id: KR4c0095_SBCK_000-1a05}
-  - {type: substitution, offset: 71, original: 㡬, replacement: 幾, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3151}}
   - {type: variant, offset: 77, length: 1, content: 業, WYG: 集類}
   - {type: variant, offset: 79, length: 71, content: 鳴以目其前集庶警子孫耳其述先大夫所著家諜照乗傳及𥙷亡舅名權四嵗能諷誦其舅水輪陳君然十六著劉氏洞史三十卷賛祖彭城公中興事并愚自撰宻史皆别編次云有, WYG: ''}
   - {type: 'kr:newline', offset: 91, content: '
@@ -36,7 +34,6 @@ markers:
       ', id: KR4c0095_krp_000-bkkkrnewl6}
   - {type: line-break, offset: 91, content: '', id: KR4c0095_SBCK_000-1a06}
   - {type: variant, offset: 95, length: 1, content: 所, SBCK: 􅀁}
-  - {type: substitution, offset: 100, original: 乗, replacement: 乘, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0938}}
   - {type: variant, offset: 103, length: 1, content: 𥙷, SBCK: 􅀘}
   - {type: punctuation, offset: 106, content: (, id: KR4c0095_krp_000-bkkpn1}
   - {type: punctuation, offset: 112, content: /, id: KR4c0095_krp_000-bkkpn2}
@@ -48,14 +45,11 @@ markers:
   - {type: punctuation, offset: 118, content: (, id: KR4c0095_krp_000-bkkpn4}
   - {type: punctuation, offset: 124, content: /, id: KR4c0095_krp_000-bkkpn5}
   - {type: punctuation, offset: 130, content: ), id: KR4c0095_krp_000-bkkpn6}
-  - {type: substitution, offset: 130, original: 賛, replacement: 贊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1526}}
-  - {type: substitution, offset: 142, original: 宻, replacement: 密, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3073}}
   - {type: 'kr:newline', offset: 145, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl8}
   - {type: line-break, offset: 145, content: '', id: KR4c0095_SBCK_000-1a08}
   - {type: variant, offset: 151, length: 18, content: 光啟三年泗水司空氏中條王官谷濯纓亭記, WYG: 提要臣等謹案}
-  - {type: substitution, offset: 152, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
   - {type: 'kr:newline', offset: 166, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl9}
@@ -106,7 +100,6 @@ markers:
   - {type: line-break, offset: 22, content: '', id: KR4c0095_SBCK_000-2a05}
   - {type: indent, offset: 22, content: 　　　　, id: KR4c0095_krp_000-bkkind7}
   - {type: variant, offset: 22, length: 1, content: 将, SBCK: 􅀅}
-  - {type: substitution, offset: 22, original: 将, replacement: 將, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0782}}
   - {type: indent, offset: 24, content: 　, id: KR4c0095_krp_000-bkkind8}
   - {type: 'kr:newline', offset: 27, content: '
 
@@ -141,7 +134,6 @@ markers:
       ', id: KR4c0095_krp_000-bkkkrnewl14}
   - {type: line-break, offset: 55, content: '', id: KR4c0095_SBCK_000-2b02}
   - {type: indent, offset: 55, content: 　　　, id: KR4c0095_krp_000-bkkind17}
-  - {type: substitution, offset: 56, original: 鷰, replacement: 燕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1516}}
   - {type: 'kr:newline', offset: 57, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl15}
@@ -247,7 +239,6 @@ markers:
   - {type: line-break, offset: 156, content: '', id: KR4c0095_SBCK_000-3b03}
   - {type: indent, offset: 156, content: 　　　　, id: KR4c0095_krp_000-bkkind42}
   - {type: indent, offset: 160, content: 　, id: KR4c0095_krp_000-bkkind43}
-  - {type: substitution, offset: 160, original: 叚, replacement: 假, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1105}}
   - {type: 'kr:newline', offset: 163, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl34}
@@ -259,7 +250,6 @@ markers:
       ', id: KR4c0095_krp_000-bkkkrnewl35}
   - {type: line-break, offset: 169, content: '', id: KR4c0095_SBCK_000-3b05}
   - {type: indent, offset: 169, content: 　　　　, id: KR4c0095_krp_000-bkkind46}
-  - {type: substitution, offset: 169, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
   - {type: 'kr:newline', offset: 171, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl36}
@@ -301,14 +291,12 @@ markers:
   - {type: line-break, offset: 193, content: '', id: KR4c0095_SBCK_000-4a04}
   - {type: indent, offset: 193, content: 　　　　　, id: KR4c0095_krp_000-bkkind54}
   - {type: indent, offset: 198, content: 　, id: KR4c0095_krp_000-bkkind55}
-  - {type: substitution, offset: 203, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
   - {type: 'kr:newline', offset: 206, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl44}
   - {type: line-break, offset: 206, content: '', id: KR4c0095_SBCK_000-4a05}
   - {type: indent, offset: 206, content: 　　　　　, id: KR4c0095_krp_000-bkkind56}
   - {type: variant, offset: 206, length: 1, content: 觧, WYG: 五代史謂乾寧三年昭宗幸華州所立還朝乃封建潁川郡王而碑稱為乾寧元年立已書建為潁川郡王葢史之誤其時建方強横昭宗不得已而譽之奉敕為文詞多誡飭足見其剛正之氣矣又集内解}
-  - {type: substitution, offset: 206, original: 觧, replacement: 解, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3270}}
   - {type: 'kr:newline', offset: 211, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl45}
@@ -329,7 +317,6 @@ markers:
   - {type: line-break, offset: 216, content: '', id: KR4c0095_SBCK_000-4a08}
   - {type: indent, offset: 216, content: 　　　　　, id: KR4c0095_krp_000-bkkind59}
   - {type: variant, offset: 216, length: 4, content: 王公行状, WYG: 六巻獨題曰碑寔則他巻亦有碑文例殊叢脞今併削之云乾隆四十三年八月恭校}
-  - {type: substitution, offset: 219, original: 状, replacement: 狀, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0373}}
   - {type: indent, offset: 220, content: 　, id: KR4c0095_krp_000-bkkind60}
   - {type: variant, offset: 221, length: 111, content: 考功石氏墓誌復安南碑第八卷雜著題山賦共命鳥賦釋怨春愁賦情賦連珠詩賦第九卷雜著温州仙巖寺碑三賢贊觀音贊李翰林寫真贊今相國地藏賛香嚴長老贊王貞公賛相國老君化莫雕刻律疏澤州靈泉院記第十卷雜著夀星述擢英集述觀音懴文迎修十會齋雲臺三, WYG: 總纂}
   - {type: page-break, offset: 221, content: '', id: KR4c0095_WYG_000-3a, image: WYG1083/WYG1083-0488c.png}
@@ -342,7 +329,6 @@ markers:
       ', id: KR4c0095_krp_000-bkkkrnewl49}
   - {type: line-break, offset: 223, content: '', id: KR4c0095_SBCK_000-4b01}
   - {type: indent, offset: 223, content: 　　　　　, id: KR4c0095_krp_000-bkkind61}
-  - {type: substitution, offset: 226, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0294}}
   - {type: indent, offset: 227, content: 　, id: KR4c0095_krp_000-bkkind62}
   - {type: 'kr:newline', offset: 231, content: '
 
@@ -396,7 +382,6 @@ markers:
       ', id: KR4c0095_krp_000-bkkkrnewl59}
   - {type: line-break, offset: 259, content: '', id: KR4c0095_SBCK_000-5a02}
   - {type: indent, offset: 259, content: 　　　, id: KR4c0095_krp_000-bkkind74}
-  - {type: substitution, offset: 259, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4515}}
   - {type: indent, offset: 265, content: 　, id: KR4c0095_krp_000-bkkind75}
   - {type: 'kr:newline', offset: 268, content: '
 
@@ -410,14 +395,12 @@ markers:
   - {type: line-break, offset: 277, content: '', id: KR4c0095_SBCK_000-5a04}
   - {type: indent, offset: 277, content: 　　　, id: KR4c0095_krp_000-bkkind78}
   - {type: variant, offset: 279, length: 1, content: 國, SBCK: 􅀦}
-  - {type: substitution, offset: 282, original: 賛, replacement: 贊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1526}}
   - {type: indent, offset: 283, content: 　, id: KR4c0095_krp_000-bkkind79}
   - {type: 'kr:newline', offset: 288, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl62}
   - {type: line-break, offset: 288, content: '', id: KR4c0095_SBCK_000-5a05}
   - {type: indent, offset: 288, content: 　　　　, id: KR4c0095_krp_000-bkkind80}
-  - {type: substitution, offset: 291, original: 賛, replacement: 贊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1526}}
   - {type: indent, offset: 292, content: 　, id: KR4c0095_krp_000-bkkind81}
   - {type: variant, offset: 293, length: 1, content: 國, SBCK: 􅀦}
   - {type: 'kr:newline', offset: 296, content: '
@@ -452,7 +435,6 @@ markers:
   - {type: line-break, offset: 320, content: '', id: KR4c0095_SBCK_000-5b02}
   - {type: indent, offset: 320, content: 　　　, id: KR4c0095_krp_000-bkkind88}
   - {type: indent, offset: 324, content: 　, id: KR4c0095_krp_000-bkkind89}
-  - {type: substitution, offset: 328, original: 齋, replacement: 齊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3904}}
   - {type: 'kr:newline', offset: 329, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl69}
@@ -461,7 +443,6 @@ markers:
   - {type: variant, offset: 333, length: 16, content: 堂十㑹齋文注愍征賦述障車文成均賦, WYG: 臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀欽定四庫全書}
   - {type: page-break, offset: 333, content: '', id: KR4c0095_WYG_001-1a, image: WYG1083/WYG1083-0489a.png}
   - {type: indent, offset: 334, content: 　, id: KR4c0095_krp_000-bkkind91}
-  - {type: substitution, offset: 336, original: 齋, replacement: 齊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3904}}
   - {type: 'kr:newline', offset: 338, content: '
 
       ', id: KR4c0095_krp_000-bkkkrnewl70}
@@ -484,4 +465,4 @@ markers:
 
       ', id: KR4c0095_krp_000-bkkkrnewl73}
   back: []
-hash: sha256:1ce94ba8211a4caeb1d9283b366273151dbeceab46b52ef1f7f57061a611257f
+hash: sha256:d67f67354da434e5f29d859b8f4ebfe5121e4159bc71e65ee3ce0d21d54a4714
